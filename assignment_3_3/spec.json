@@ -1,0 +1,23 @@
+{
+  "about": "The scene and the rules of the lamp challenge. Units: mm, g. World frame: z up, ground at z = 0, origin under the centre of the table.",
+  "bulb": {"center": [50.0, 0.0, 270.0], "radius": 20.0, "mass": 2.7},
+  "stand_area": {"center": [200.0, 0.0, 0.0], "radius": 60.0},
+  "table": {"min": [-125.0, -125.0, 0.0], "max": [125.0, 125.0, 100.0]},
+  "paper": {"gsm": 80.0, "flap_width": 8.0, "sheet": [420.0, 297.0], "sheet_budget": 4},
+  "checks": {
+    "max_parts": 1,
+    "nonplanar_min": 10.0,
+    "planarity": 1e-9,
+    "ground_contact": 0.5,
+    "table_warn": 10.0,
+    "bulb_touch": 0.5,
+    "bulb_depth_fail": 1.0,
+    "bulb_contact_band": 1.0,
+    "held_tilt_fail": -1.0,
+    "held_tilt_warn": 10.0,
+    "tip_tilt_warn": 5.0,
+    "strip_min": 20.0,
+    "strip_max": 80.0,
+    "strip_tol": 1.0
+  }
+}

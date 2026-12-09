@@ -1,0 +1,7 @@
+newmtl wall_shelf
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.1 0.1 0.1
+Ns 30
+illum 2
+map_Kd wall_shelf_color.png

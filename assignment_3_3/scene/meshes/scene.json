@@ -1,0 +1,156 @@
+{
+ "units": "mm",
+ "chair_mm_per_unit": 23.0,
+ "chair_rot_deg": -45.0,
+ "chair_shift": [
+  -205.94713380415993,
+  -114.05013786417067,
+  6.307332141328318
+ ],
+ "ground_z": 0.0,
+ "floor_z": -3.0,
+ "table_center": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "table_rot_deg": 0.0,
+ "light_frame": {
+  "center": [
+   -50.0,
+   -25.0,
+   210.0
+  ],
+  "radius": 460.0
+ },
+ "bbox": [
+  [
+   -429.2738195600383,
+   -174.26001305154912,
+   0.0
+  ],
+  [
+   137.149554349899,
+   125.00000000000001,
+   257.25641489946753
+  ]
+ ],
+ "chair_bbox": [
+  [
+   -429.2738195600383,
+   -174.26001305154912,
+   0.0
+  ],
+  [
+   -145.87190159186525,
+   109.61686524059604,
+   257.25641489946753
+  ]
+ ],
+ "parts": [
+  "table_leg0_hook_light_s0",
+  "table_leg0_hook_light_s1",
+  "table_leg0_hook_light_s2",
+  "table_leg0_hook_light_s3",
+  "table_leg1_hook_light_s0",
+  "table_leg1_hook_light_s1",
+  "table_leg1_hook_light_s2",
+  "table_leg1_hook_light_s3",
+  "table_leg2_thread_dark_s0",
+  "table_leg2_thread_dark_s1",
+  "table_leg2_thread_dark_s2",
+  "table_leg2_thread_dark_s3",
+  "table_top_220x220x6",
+  "table_top_edge",
+  "vase_gourd_a",
+  "vase_gourd_b",
+  "vase_pillow",
+  "vase_jug"
+ ],
+ "top_z": 100.0,
+ "table_bbox": [
+  [
+   -137.0853822087619,
+   -125.00000000000001,
+   0.0
+  ],
+  [
+   137.149554349899,
+   125.00000000000001,
+   100.0
+  ]
+ ],
+ "lamp_stand_area": {
+  "center": [
+   200.0,
+   0.0,
+   0.0
+  ],
+  "diameter": 120.0
+ },
+ "bulb": {
+  "center": [
+   50.0,
+   0.0,
+   270.0
+  ],
+  "diameter": 40.0
+ },
+ "rug": {
+  "x": [
+   -484.2738195600383,
+   315.0
+  ],
+  "y": [
+   -229.26001305154912,
+   229.26001305154912
+  ],
+  "thickness": 3.0
+ },
+ "walls": {
+  "x": -656.33,
+  "y": 375.69
+ },
+ "cameras": {
+  "hero": {
+   "eye": [
+    -84.63690978001915,
+    -1376.9639200725971,
+    356.96774728904984
+   ],
+   "target": [
+    -84.63690978001915,
+    -8.127025661061225,
+    175.83970108756475
+   ],
+   "lens": 50.0,
+   "fov_h_deg": 39.597752709049864,
+   "aspect": 1.7777777777777777
+  }
+ },
+ "floor_tex": {
+  "tile": 494.9747468305833,
+  "color": "tex/parquet_color.jpg",
+  "normal": "tex/parquet_normal.png",
+  "rough": "tex/parquet_rough.png"
+ },
+ "wall_art": {
+  "prints": {
+   "center": [
+    -250.0,
+    375.69,
+    360.94102819470714
+   ],
+   "size": [
+    267.1299825921168,
+    139.1820473354526
+   ],
+   "scale": 0.15306673976230525,
+   "texture": "tex/print_chair.png"
+  },
+  "band": [
+   287.25641489946753,
+   451.0
+  ]
+ }
+}

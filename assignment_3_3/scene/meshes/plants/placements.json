@@ -1,0 +1,135 @@
+{
+ "preset": "Selected",
+ "units": "mm",
+ "up": "z",
+ "frame": "livingroom_scene world (same as meshes/scene.json)",
+ "note": "OBJs are already placed; the transform used is listed for reference (scale, then rotation about z, then translation of the plant's local frame).",
+ "plants": [
+  {
+   "name": "wall_shelf",
+   "title": "Wall shelf",
+   "where": "shelf, in place of the painting",
+   "scale": 1.0,
+   "rot_z_deg": 0.0,
+   "translate": [
+    -282.234,
+    298.89,
+    70.0
+   ],
+   "obj": "wall_shelf/wall_shelf.obj",
+   "texture": "wall_shelf/wall_shelf_color.png",
+   "texture_px": [
+    1824,
+    1500
+   ],
+   "px_per_mm": 6.0,
+   "faces": 110,
+   "flat_pieces": 14
+  },
+  {
+   "name": "bamboo_trio",
+   "title": "Spiral trio",
+   "where": "floor, back-left corner",
+   "scale": 0.75,
+   "rot_z_deg": 0,
+   "translate": [
+    -572.0,
+    292.0,
+    -3.0
+   ],
+   "obj": "bamboo_trio/bamboo_trio.obj",
+   "texture": "bamboo_trio/bamboo_trio_color.png",
+   "texture_px": [
+    3930,
+    4096
+   ],
+   "px_per_mm": 3.324,
+   "faces": 8418,
+   "flat_pieces": 596
+  },
+  {
+   "name": "snake_trifasciata",
+   "title": "Snake plant",
+   "where": "floor, right of the arch",
+   "scale": 0.75,
+   "rot_z_deg": 20,
+   "translate": [
+    452.0,
+    296.0,
+    -3.0
+   ],
+   "obj": "snake_trifasciata/snake_trifasciata.obj",
+   "texture": "snake_trifasciata/snake_trifasciata_color.png",
+   "texture_px": [
+    3744,
+    4096
+   ],
+   "px_per_mm": 5.798,
+   "faces": 2576,
+   "flat_pieces": 52
+  },
+  {
+   "name": "cactus_barrel",
+   "title": "Golden barrel",
+   "where": "table, front-right corner",
+   "scale": 0.42,
+   "rot_z_deg": 0,
+   "translate": [
+    58.0,
+    -58.0,
+    100.0
+   ],
+   "obj": "cactus_barrel/cactus_barrel.obj",
+   "texture": "cactus_barrel/cactus_barrel_color.png",
+   "texture_px": [
+    3623,
+    4096
+   ],
+   "px_per_mm": 3.424,
+   "faces": 1078,
+   "flat_pieces": 54
+  },
+  {
+   "name": "echeveria",
+   "title": "Echeveria",
+   "where": "shelf, left end (overhanging)",
+   "scale": 0.65,
+   "rot_z_deg": 0,
+   "translate": [
+    -362.234,
+    330.69,
+    330.0
+   ],
+   "obj": "echeveria/echeveria.obj",
+   "texture": "echeveria/echeveria_color.png",
+   "texture_px": [
+    2004,
+    2172
+   ],
+   "px_per_mm": 6.0,
+   "faces": 1650,
+   "flat_pieces": 118
+  },
+  {
+   "name": "trail_pearls",
+   "title": "String of pearls",
+   "where": "shelf (trailing over the edge)",
+   "scale": 1.0,
+   "rot_z_deg": 0.0,
+   "translate": [
+    -212.234,
+    298.89,
+    70.0
+   ],
+   "obj": "trail_pearls/trail_pearls.obj",
+   "texture": "trail_pearls/trail_pearls_color.png",
+   "texture_px": [
+    3643,
+    4096
+   ],
+   "px_per_mm": 5.269,
+   "faces": 7762,
+   "flat_pieces": 52
+  }
+ ]
+}
